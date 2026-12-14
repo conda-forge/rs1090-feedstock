@@ -1,5 +1,5 @@
 {% set name = "rs1090" %}
-{% set version = "0.8.1" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,14 +7,14 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rs1090-{{ version }}.tar.gz
-  sha256: 5cfe2bebed28d0086d72730e5ffeb44f5d0fba95898e9df3250ab62e07158d84
+  sha256: 0e25fd935512a398fed1a35c04d1fdb67326858cc7cc9ed12cc82f6bf444b5bc
 
 build:
   skip: true  # [py<310 or python_impl == 'pypy' or free_threaded_python]
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   build:
