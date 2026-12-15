@@ -10,7 +10,7 @@ source:
   sha256: 0e25fd935512a398fed1a35c04d1fdb67326858cc7cc9ed12cc82f6bf444b5bc
 
 build:
-  skip: true  # [py<310 or python_impl == 'pypy' or free_threaded_python]
+  skip: true  # [py<312 or python_impl == 'pypy' or free_threaded_python]
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - {{ PYTHON }} -m pip install . -vv
