@@ -1,5 +1,5 @@
 {% set name = "rs1090" %}
-{% set version = "0.9.0" %}
+{% set version = "0.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rs1090-{{ version }}.tar.gz
-  sha256: 0e25fd935512a398fed1a35c04d1fdb67326858cc7cc9ed12cc82f6bf444b5bc
+  sha256: ad3fb13814519e65a76055d5919e3f9474855f00a99605e348cd862c7ca21bf0
 
 build:
   skip: true  # [py<312 or python_impl == 'pypy' or free_threaded_python]
